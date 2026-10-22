@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "softeon-theme"
-display_area: other-projects
+display_area: hide
 display_order: 25
 thumbnail_type: img
 thumbnail_img: "assets/images/projects/softeon-theme/softeon-theme.png"

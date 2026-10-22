@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "CoDefence"
-display_area: projects
-display_order: 10
+display_area: other-projects
+display_order: 35
 thumbnail_type: img
 thumbnail_img: "assets/images/projects/CoDefence/CoDefence.png"
 thumbnail_vid: ""
@@ -13,8 +13,8 @@ tags:
   - 개인프로젝트
 ---
 
-화면 위에서 떨어지는 코드를 입력해 바이러스의 침투를 막는 타자 연습 디펜스 게임입니다.
-웹에서 플레이할 수 있습니다.
+<!-- 화면 위에서 떨어지는 코드를 입력해 바이러스의 침투를 막는 타자 연습 디펜스 게임입니다.
+웹에서 플레이할 수 있습니다. -->
 <!-- preview -->
 
 <div class="print-hide">
