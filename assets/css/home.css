@@ -1,0 +1,409 @@
+/* Home theme based on unslop by Damir Sokolovsky (@heydamir), CC BY 4.0.
+ * https://heydamir.design/unslop — Neon sci-fi direction retained.
+ */
+html[data-theme="dark"] {
+  --bg: #101114;
+  --surface: #181a20;
+  --surface-raised: #1c1e26;
+  --line-soft: rgba(154,174,204,.17);
+  --muted: #c2c3ce;
+  --muted-soft: #9298aa;
+  --shadow: none;
+}
+
+html[data-theme="dark"] .site-header {
+  background: rgba(16,17,20,.94);
+  border-bottom: 1px solid rgba(76,215,246,.16);
+  box-shadow: 0 1px 16px rgba(76,215,246,.035);
+}
+
+.header-layout {
+  min-height: 72px;
+}
+
+.site-brand {
+  font-weight: 600;
+}
+
+.theme-toggle,
+.print-nav-link {
+  min-height: 36px;
+  border-radius: 4px;
+  font-weight: 500;
+  letter-spacing: .025em;
+}
+
+html[data-theme="dark"] .theme-toggle {
+  box-shadow: none;
+  background: rgba(208,188,255,.035);
+}
+
+html[data-theme="dark"] .theme-toggle-icon {
+  width: 10px;
+  height: 10px;
+  box-shadow: 0 0 8px rgba(76,215,246,.4);
+}
+
+.site-hero {
+  min-height: 456px;
+  padding: 64px 0 72px;
+}
+
+html[data-theme="dark"] .site-hero::before {
+  background: linear-gradient(rgba(167,149,215,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(167,149,215,.07) 1px,transparent 1px),radial-gradient(ellipse at 50% 45%,rgba(131,89,192,.13),transparent 60%);
+  background-size: 48px 48px,48px 48px,auto;
+  opacity: 1;
+  mask-image: linear-gradient(to bottom,#000 55%,transparent 100%);
+}
+
+html[data-theme="dark"] .site-hero h1 {
+  font-size: 72px;
+  line-height: 1.12;
+  font-weight: 600;
+  color: #f0eafc;
+  text-shadow: 0 0 3px rgba(208,188,255,.35),0 0 24px rgba(178,139,244,.25);
+}
+
+html[data-theme="dark"] .eyebrow {
+  border-color: rgba(76,215,246,.26);
+  background: rgba(76,215,246,.045);
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: 500;
+  letter-spacing: .045em;
+  font-size: 12px;
+}
+
+html[data-theme="dark"] .eyebrow::before {
+  width: 6px;
+  height: 6px;
+  box-shadow: 0 0 10px rgba(76,215,246,.75);
+}
+
+.hero-copy .eyebrow {
+  margin-bottom: 28px;
+}
+
+.hero-intro {
+  font-size: 18px;
+  margin-top: 24px;
+  color: #b8b9ca;
+}
+
+h2 {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+h3 {
+  font-weight: 600;
+}
+
+.section {
+  padding: 32px 0 64px;
+}
+
+.section-heading,.about-heading {
+  margin-bottom: 24px;
+}
+
+html[data-theme="dark"] .section-heading h2::before {
+  width: 24px;
+  height: 2px;
+  box-shadow: 0 0 10px rgba(76,215,246,.35);
+}
+
+html[data-theme="dark"] .about-card,
+html[data-theme="dark"] .project-card,
+html[data-theme="dark"] .compact-card,
+html[data-theme="dark"] .current-projects-card {
+  border-color: rgba(159,174,204,.18);
+  border-radius: 8px;
+  background: rgba(25,27,34,.78);
+  backdrop-filter: none;
+  box-shadow: none;
+}
+
+html[data-theme="dark"] .about-card::after,
+html[data-theme="dark"] .project-card::after,
+html[data-theme="dark"] .compact-card::after,
+html[data-theme="dark"] .current-projects-card::after {
+  content: none;
+}
+
+.about-panel {
+  padding: 32px;
+  column-gap: 40px;
+  row-gap: 8px;
+}
+
+.about-panel > h3 {
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.about-panel .lead {
+  font-size: 17px;
+  line-height: 1.75;
+  text-align: left;
+  word-break: keep-all;
+}
+
+html[data-theme="dark"] .tag-list li {
+  border: 1px solid rgba(76,215,246,.2);
+  border-radius: 3px;
+  padding: 4px 8px;
+  background: rgba(76,215,246,.055);
+  color: #a8dae4;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+
+.tag-list {
+  margin-top: 16px;
+  gap: 8px;
+}
+
+html[data-theme="dark"] .about-links a {
+  min-height: 60px;
+  padding: 16px 24px;
+  border-color: rgba(208,188,255,.28);
+  border-radius: 4px;
+  background: rgba(208,188,255,.035);
+  box-shadow: none;
+  letter-spacing: .025em;
+  font-weight: 500;
+}
+
+html[data-theme="dark"] .about-links a:nth-child(even) {
+  border-color: rgba(76,215,246,.25);
+  background: rgba(76,215,246,.03);
+}
+
+html[data-theme="dark"] .project-card::before {
+  background: linear-gradient(180deg,rgba(9,12,20,.02) 0%,rgba(9,12,20,.10) 36%,rgba(9,12,20,.82) 63%,rgba(9,12,20,.98) 100%);
+}
+
+html[data-theme="dark"] .project-card .project-thumbnail img,
+html[data-theme="dark"] .project-card .project-thumbnail iframe {
+  opacity: .94;
+}
+
+html[data-theme="dark"] .project-card .project-card-body {
+  padding: 24px;
+}
+
+.project-card h3 {
+  font-size: 24px;
+}
+
+.project-card p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #d0d3de;
+}
+
+.project-card .tag-list {
+  margin-top: 16px;
+}
+
+.compact-card h3 {
+  font-size: 22px;
+}
+
+html[data-theme="dark"] .about-card:hover,
+html[data-theme="dark"] .project-card:hover,
+html[data-theme="dark"] .compact-card:hover,
+html[data-theme="dark"] .current-projects-card:hover {
+  border-color: rgba(76,215,246,.45);
+  box-shadow: 0 0 16px rgba(76,215,246,.07);
+  transform: translateY(-2px);
+}
+
+.current-projects-media {
+  padding: 16px;
+}
+
+.current-projects-media .tag-list {
+  padding: 16px 0 0;
+}
+
+.current-projects-body {
+  padding: 24px;
+}
+
+.current-projects-media .project-thumbnail {
+  background: #272b33;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 4px;
+}
+
+@media(max-width:820px) {
+  .site-hero {
+    min-height: 360px;
+    padding: 48px 0;
+  }
+
+  html[data-theme="dark"] .site-hero h1 {
+    font-size: 44px;
+  }
+
+  .about-panel {
+    padding: 24px;
+  }
+
+  .about-panel>h3 {
+    font-size: 32px;
+  }
+
+  .about-panel-details {
+    margin-top: 16px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+}
+
+/* Light counterpart: preserve the violet / cyan sci-fi identity with readable ink. */
+html:not([data-theme="dark"]) {
+  --bg: #faf8ff;
+  --surface: #fff;
+  --surface-raised: #f1edf8;
+  --muted: #535267;
+  --muted-soft: #737087;
+  --line-soft: rgba(77,53,118,.14);
+  --secondary: #087d95;
+  --shadow: none;
+}
+
+html:not([data-theme="dark"]) .site-header {
+  background: rgba(250,248,255,.94);
+  border-bottom: 1px solid rgba(99,14,212,.14);
+  box-shadow: none;
+}
+
+html:not([data-theme="dark"]) .site-hero::before {
+  background: linear-gradient(rgba(116,82,173,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(116,82,173,.07) 1px,transparent 1px),radial-gradient(ellipse at 50% 45%,rgba(156,104,230,.11),transparent 60%);
+  background-size: 48px 48px,48px 48px,auto;
+  mask-image: linear-gradient(to bottom,#000 55%,transparent 100%);
+}
+
+html:not([data-theme="dark"]) .site-hero h1 {
+  font-size: 72px;
+  line-height: 1.12;
+  font-weight: 600;
+  color: #302142;
+  text-shadow: 0 0 24px rgba(143,84,212,.10);
+}
+
+html:not([data-theme="dark"]) .hero-intro {
+  color: #626079;
+}
+
+html:not([data-theme="dark"]) .eyebrow {
+  color: #08768d;
+  border-color: rgba(8,125,149,.27);
+  background: rgba(8,125,149,.045);
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: 500;
+  letter-spacing: .045em;
+  font-size: 12px;
+}
+
+html:not([data-theme="dark"]) .eyebrow::before {
+  background: #0797ae;
+  width: 6px;
+  height: 6px;
+  box-shadow: 0 0 8px rgba(8,151,174,.25);
+}
+
+html:not([data-theme="dark"]) .theme-toggle-icon {
+  width: 10px;
+  height: 10px;
+  background: #7c3aed;
+  box-shadow: inset -3px -2px 0 rgba(255,255,255,.65);
+}
+
+html:not([data-theme="dark"]) .section-heading h2::before {
+  width: 24px;
+  height: 2px;
+  background: #7c3aed;
+  box-shadow: 0 0 8px rgba(124,58,237,.16);
+}
+
+html:not([data-theme="dark"]) .about-card,
+html:not([data-theme="dark"]) .project-card,
+html:not([data-theme="dark"]) .compact-card,
+html:not([data-theme="dark"]) .current-projects-card {
+  border-color: rgba(77,53,118,.14);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(43,23,69,.025);
+}
+
+html:not([data-theme="dark"]) .about-card::after,
+html:not([data-theme="dark"]) .project-card::after,
+html:not([data-theme="dark"]) .compact-card::after,
+html:not([data-theme="dark"]) .current-projects-card::after {
+  content: none;
+}
+
+html:not([data-theme="dark"]) .tag-list li {
+  border: 1px solid rgba(99,14,212,.16);
+  border-radius: 3px;
+  padding: 4px 8px;
+  background: rgba(124,58,237,.045);
+  color: #66428b;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+
+html:not([data-theme="dark"]) .about-links a {
+  min-height: 60px;
+  padding: 16px 24px;
+  border-color: rgba(124,58,237,.24);
+  border-radius: 4px;
+  background: rgba(124,58,237,.025);
+  box-shadow: none;
+  letter-spacing: .025em;
+  font-weight: 500;
+}
+
+html:not([data-theme="dark"]) .about-links a:nth-child(even) {
+  border-color: rgba(8,125,149,.25);
+  background: rgba(8,125,149,.025);
+}
+
+html:not([data-theme="dark"]) .about-links a:nth-child(even)::after {
+  color: #087d95;
+}
+
+html:not([data-theme="dark"]) .project-card p {
+  color: #535267;
+}
+
+html:not([data-theme="dark"]) .current-projects-media .project-thumbnail {
+  background: #f0edf5;
+}
+
+html:not([data-theme="dark"]) .site-footer {
+  background: #f2eef8;
+}
+
+@media(max-width:820px) {
+  html:not([data-theme="dark"]) .site-hero h1 {
+    font-size: 44px;
+  }
+
+}
