@@ -12,7 +12,7 @@
       </button>
       {% if page.url contains 'print' %}
         <a class="print-nav-link" href="{{ '/' | relative_url }}">Portfolio</a>
-      {% else %}
+      {% elsif header.print_link_enabled %}
         <a class="print-nav-link" href="{{ '/print.html' | relative_url }}">Print</a>
       {% endif %}
     </div>

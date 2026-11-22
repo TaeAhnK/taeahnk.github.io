@@ -29,6 +29,9 @@
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/syntax.css' | relative_url }}">
+    {% if page.layout == 'post' %}
+      <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
+    {% endif %}
     {% if page.extra_css %}
       <link rel="stylesheet" href="{{ page.extra_css | relative_url }}">
     {% endif %}

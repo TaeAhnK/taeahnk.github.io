@@ -1,0 +1,40 @@
+{% assign ai_projects = site.data.home.ai_projects %}
+{% assign displayed_projects = site.projects | where: "display_area", "ai-projects" | sort: "display_order" | reverse %}
+{% assign ai_projects_count = include.ai_projects_count | default: site.index.ai_projects_count | default: 4 %}
+{% assign ai_projects_columns = include.ai_projects_columns | default: site.index.ai_projects_columns | default: 4 %}
+
+{% if ai_projects_count > 0 and displayed_projects.size > 0 %}
+  <section class="section{% unless include.print_mode %} print-hide{% endunless %}" id="ai-projects" aria-labelledby="ai-projects-title">
+    <div class="container">
+      <div class="section-heading">
+        {% if ai_projects.eyebrow %}
+          <p class="section-kicker">{{ ai_projects.eyebrow }}</p>
+        {% endif %}
+        <h2 id="ai-projects-title">{{ ai_projects.title }}</h2>
+        <p>{{ ai_projects.description }}</p>
+      </div>
+
+      <div class="compact-grid" style="--section-columns: {{ ai_projects_columns }};">
+        {% for project in displayed_projects limit: ai_projects_count %}
+          <article class="compact-card">
+            {% include project-thumbnail.html project=project %}
+            <div class="project-card-body">
+              {% assign project_summary = project.excerpt | strip_html | normalize_whitespace | strip %}
+              <h3>
+                <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
+              </h3>
+              <p>{{ project_summary | truncate: 88 }}</p>
+              {% if project.tags %}
+                <ul class="tag-list">
+                  {% for tag in project.tags %}
+                    <li>{{ tag }}</li>
+                  {% endfor %}
+                </ul>
+              {% endif %}
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+{% endif %}

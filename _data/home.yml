@@ -1,5 +1,6 @@
 header:
   brand: TaeAhnK's Portfolio
+  print_link_enabled: false
 
 hero:
   eyebrow: online
@@ -32,6 +33,11 @@ other_projects:
   eyebrow: 
   title: OTHER PROJECTS
   description: 
+
+ai_projects:
+  eyebrow:
+  title: AI PROJECTS
+  description:
 
 current_projects:
   eyebrow:
