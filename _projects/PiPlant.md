@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "PiPlant"
-display_area: projects
-display_order: 20
+display_area: other-projects
+display_order: 40
 thumbnail_type: img
 thumbnail_img: "assets/images/projects/PiPlant/PiPlant.png"
 thumbnail_vid: ""
@@ -14,7 +14,7 @@ tags:
   - 팀프로젝트
 ---
 
-멋쟁이사자처럼 인턴십 중 타라게임즈와 협업하여 출시를 목표로 진행한 프로젝트입니다. 파이프를 회전해 퍼즐을 푸는 캐주얼 게임입니다.
+<!-- 멋쟁이사자처럼 인턴십 중 타라게임즈와 협업하여 출시를 목표로 진행한 프로젝트입니다. 파이프를 회전해 퍼즐을 푸는 캐주얼 게임입니다. -->
 <!-- preview -->
 <div class="print-hide"> 
 <h2>Demo</h2>

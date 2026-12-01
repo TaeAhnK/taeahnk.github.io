@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "RoomGenerator"
-display_area: other-projects
+display_area: hide
 display_order: 20
 thumbnail_type: img
 thumbnail_img: "assets/images/projects/RoomGenerator/RoomGenerator.png"
